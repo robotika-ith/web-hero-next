@@ -570,11 +570,11 @@ export const divisions: DivisionPage[] = [
   },
   {
     slug: "psdm",
-    navLabel: "PSDM",
+    navLabel: "Pengelola Sumber Daya",
     seo: {
-      title: "PSDM — HERO",
+      title: "Pengelola Sumber Daya — HERO",
       description:
-        "Divisi Pengembangan Sumber Daya Mahasiswa (PSDM) Habibie Engineering Robotic of Organization (HERO).",
+        "Divisi Pengelola Sumber Daya (PSD) Habibie Engineering Robotic of Organization (HERO).",
     },
     hero: {
       titleLines: [
