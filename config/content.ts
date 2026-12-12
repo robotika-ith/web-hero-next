@@ -580,11 +580,15 @@ export const divisions: DivisionPage[] = [
       titleLines: [
         [
           { text: "P", className: "text-my-primary" },
-          { text: "engembangan" },
+          { text: "engelola" },
         ],
         [
           { text: "S", className: "text-my-primary" },
-          { text: "DM" },
+          { text: "umber" },
+        ],
+        [
+          { text: "D", className: "text-my-primary" },
+          { text: "aya" },
         ],
       ],
       image: "/assets/divisi/psdm/hero.JPG",
