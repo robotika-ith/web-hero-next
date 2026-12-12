@@ -264,7 +264,7 @@ export const homePage = {
         },
         {
           icon: "sliders" as IconName,
-          title: "Pengembangan SDM",
+          title: "Pengelola Sumber Daya",
           description:
             "Mengembangkan sumber daya manusia yang kompeten dalam bidang robotika melalui pelatihan dan workshop.",
         },
@@ -569,7 +569,7 @@ export const divisions: DivisionPage[] = [
     },
   },
   {
-    slug: "psdm",
+    slug: "psd",
     navLabel: "Pengelola Sumber Daya",
     seo: {
       title: "Pengelola Sumber Daya — HERO",
@@ -601,18 +601,18 @@ export const divisions: DivisionPage[] = [
       coordinator: {
         image: "/assets/divisi/psdm/psdm-koor-anwar.webp",
         name: "Fahrul Septiawan",
-        role: "Koordinator PSDM",
+        role: "Koordinator PSD",
       },
       groups: [
         {
           members: [
-            { image: "/assets/divisi/psdm/psdm-aizah.webp", name: "Nur Azisah Basir", role: "Anggota PSDM" },
-            { image: "/assets/divisi/psdm/psdm-aji.webp", name: "Muhammad Ismail Haji", role: "Anggota PSDM" },
-            { image: "/assets/divisi/psdm/psdm-aliando.webp", name: "Nur Aqmal Nurdin", role: "Anggota PSDM" },
-            { image: "/assets/divisi/psdm/psdm-andir.webp", name: "Andi Risawameqga", role: "Anggota PSDM" },
-            { image: "/assets/divisi/psdm/psdm-eka.webp", name: "Eka Tanduklangi", role: "Anggota PSDM" },
-            { image: "/assets/divisi/psdm/psdm-rani.webp", name: "Andi Maharani", role: "Anggota PSDM" },
-            { image: "/assets/divisi/psdm/psdm-revan.webp", name: "Muh. Revan", role: "Anggota PSDM" },
+            { image: "/assets/divisi/psdm/psdm-aizah.webp", name: "Nur Azisah Basir", role: "Anggota PSD" },
+            { image: "/assets/divisi/psdm/psdm-aji.webp", name: "Muhammad Ismail Haji", role: "Anggota PSD" },
+            { image: "/assets/divisi/psdm/psdm-aliando.webp", name: "Nur Aqmal Nurdin", role: "Anggota PSD" },
+            { image: "/assets/divisi/psdm/psdm-andir.webp", name: "Andi Risawameqga", role: "Anggota PSD" },
+            { image: "/assets/divisi/psdm/psdm-eka.webp", name: "Eka Tanduklangi", role: "Anggota PSD" },
+            { image: "/assets/divisi/psdm/psdm-rani.webp", name: "Andi Maharani", role: "Anggota PSD" },
+            { image: "/assets/divisi/psdm/psdm-revan.webp", name: "Muh. Revan", role: "Anggota PSD" },
           ],
         },
       ],
@@ -768,7 +768,7 @@ export const angkatanPage: AngkatanPage = {
         { image: "/assets/angkatan/2025/semua.jpeg", name: "Foto bersama seluruh anggota Angkatan 2025", role: "Angkatan 2025" },
         { image: "/assets/angkatan/2025/intiii.jpg", name: "Foto Pengurus Inti Angkatan 2025", role: "Angkatan 2025" },
         { image: "/assets/angkatan/2025/humas.jpg", name: "Foto Divisi Humas Angkatan 2025", role: "Angkatan 2025" },
-        { image: "/assets/angkatan/2025/psdm.jpg", name: "Foto Divisi PSDM Angkatan 2025", role: "Angkatan 2025" },
+        { image: "/assets/angkatan/2025/psdm.jpg", name: "Foto Divisi PSD Angkatan 2025", role: "Angkatan 2025" },
         { image: "/assets/angkatan/2025/risetcerdas.jpg", name: "Foto Divisi Riset dan Pengembangan Angkatan 2025", role: "Angkatan 2025" },
       ],
     },
