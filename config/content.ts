@@ -121,7 +121,7 @@ export const siteConfig = {
   description:
     "Unit Kegiatan Mahasiswa Habibie Engineering Robotic of Organization (HERO) Institut Teknologi B.J. Habibie — wadah pengembangan minat, bakat, dan pengetahuan di bidang robotika.",
   logo: "/assets/hero.png",
-  copyright: "© 2025 Habibie Engineering Robotic of Organization",
+  copyright: "© 2026 Habibie Engineering Robotic of Organization",
   footerImage: "/assets/footer.JPG",
   backgroundImage: "/assets/bg1.svg",
 } as const;
@@ -233,7 +233,7 @@ export const homePage = {
     ] as TextSegment[],
     visi: {
       label: "Visi",
-      body: "Menjadi pusat inovasi teknologi robotika bertujuan untuk meningkatkan kapasitas teknologi dan keahlian teknis mahasiswa di lingkungan kampus, serta mendorong integrasi robotika dalam pendidikan dan penelitian.",
+      body: "Menjadi pusat inovasi teknologi robotika untuk meningkatkan kapasitas teknologi dan keahlian teknis mahasiswa/mahasiswi di lingkungan Institut Teknologi Bacharuddin Jusuf Habibie Kota Parepare, serta mendorong integrasi robotika dalam pendidikan dan penelitian.",
     },
     misi: {
       label: "Misi",
@@ -242,37 +242,43 @@ export const homePage = {
           icon: "book" as IconName,
           title: "Integrasi Kurikulum",
           description:
-            "Mengintegrasikan teknologi robotika dalam kurikulum untuk memastikan mahasiswa memiliki pengetahuan dan keterampilan yang relevan dengan perkembangan teknologi.",
+            "Mengintegrasikan teknologi robotika untuk memastikan mahasiswa/mahasiswi memiliki pengetahuan dan keterampilan yang relevan dengan perkembangan teknologi.",
         },
         {
           icon: "layers" as IconName,
           title: "Pengembangan Inovasi",
           description:
-            "Mendorong pengembangan inovasi dan kreativitas dalam bidang robotika melalui penelitian dan pengembangan proyek.",
+            "Memberikan peluang kepada mahasiswa/mahasiswi untuk belajar dan mengembangkan keterampilan melalui program-program pelatihan dan workshop serta kompetisi di bidang yang relevan.",
         },
         {
           icon: "users" as IconName,
           title: "Kolaborasi",
           description:
-            "Membangun jaringan kolaborasi dengan industri dan institusi pendidikan untuk pengembangan bersama.",
+            "Mendorong kolaborasi antara mahasiswa/mahasiswi dari berbagai program studi untuk mengembangkan solusi robotika yang lebih holistik.",
         },
         {
           icon: "lightbulb" as IconName,
           title: "Kompetisi",
           description:
-            "Mengikuti kompetisi robotika nasional dan internasional untuk meningkatkan kemampuan dan prestasi.",
+            "Mendorong mahasiswa/mahasiswi untuk berinovasi dalam menciptakan solusi teknologi yang dapat bermanfaat bagi masyarakat.",
         },
         {
           icon: "sliders" as IconName,
           title: "Pengelola Sumber Daya",
           description:
-            "Mengembangkan sumber daya manusia yang kompeten dalam bidang robotika melalui pelatihan dan workshop.",
+            "Menjadi wadah bagi mahasiswa/mahasiswi untuk saling berbagi pengetahuan, pengalaman, dan ide-ide kreatif dalam bidang robotika.",
         },
         {
           icon: "bolt" as IconName,
           title: "Inovasi Teknologi",
           description:
-            "Mengembangkan teknologi robotika yang inovatif dan bermanfaat bagi masyarakat.",
+            "Menyumbangkan karya kreatif dan inovatif dalam bidang robotika untuk kepentingan sosial dan lingkungan. ",
+        },
+        {
+          icon: "book" as IconName,
+          title: "Inovasi Teknologi",
+          description:
+            "Menyumbangkan karya kreatif dan inovatif dalam bidang robotika untuk kepentingan sosial dan lingkungan. ",
         },
       ],
     },
